@@ -17,4 +17,4 @@ Me interesa el **desarrollo backend y web**, el **soporte técnico** y el **aseg
 
 ### Contacto
 
-📧 homezestiven@gmail.com · 📍 Bogotá, Colombia
+📧 homezestiven@gmail.com · 📍 Bogotá, Colombia · 💼 [LinkedIn](https://www.linkedin.com/in/einllel-estiven-homez-guzman-764a84310/)
